@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f6f8;
+  color: #333;
+  text-align: center;
+}
+
+section {
+  padding: 80px 10%;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-bottom: 10px;
+}
+
+p {
+  color: #777;
+  line-height: 1.6;
+}
+
+.section-desc {
+  max-width: 600px;
+  margin: 0 auto 60px;
+}
+
+.logo {
+  margin-bottom: 40px;
+}
+
+
+.buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.ios {
+  background: #26c4b6;
+}
+
+.mac {
+  background: #6174ff;
+}
+
+
+.features-grid {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  text-align: left;
+}
+
+.feature-image img {
+  width: 100%;
+  max-width: 600px;
+}
+
+.feature-text div {
+  margin-bottom: 30px;
+}
+
+.devices {
+  width: 100%;
+  max-width: 700px;
+  margin-top: 30px;
+}
+
+.workflow-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+.workflow-grid div {
+  flex: 1;
+}
+
+.workflow-grid img {
+  margin-bottom: 10px;
+  margin-top: 30px;
+}
+
+.companies {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.companies img {
+  max-height: 40px;
+}
+
+.cta {
+  background: #f5f6f8;
+}
+
+footer {
+  background: #eaeaea;
+  padding: 40px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 10px 40px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555;
+}
+
+.social img {
+  margin-left: 15px;
+}
+
+@media (max-width: 1024px) {
+
+  .features-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .workflow-grid {
+    flex-direction: column;
+  }
+
+  .companies {
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+  }
